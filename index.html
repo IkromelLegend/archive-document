@@ -4,44 +4,35 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Архивные документы — Mirador</title>
+  <link rel="icon" href="data:,">  <!-- убирает 404 favicon из консоли -->
   <link rel="stylesheet" href="https://unpkg.com/mirador@3/dist/mirador.css">
-  <style>
-    html, body { height: 100%; margin: 0; }
-    #mirador { height: 100vh; }
-  </style>
+  <style>html,body{height:100%;margin:0}#mirador{height:100vh}</style>
 </head>
 <body>
   <div id="mirador"></div>
-  
   <script src="https://unpkg.com/mirador@3/dist/mirador.min.js"></script>
   <script>
-    // Базовый URL для raw-файлов
     const BASE = "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/";
-    
-    // Функция для кодирования кириллических имён файлов
-    function manifestUrl(filename) {
-      return BASE + encodeURIComponent(filename).replace(/%2F/g, "/");
-    }
+    const url = f => BASE + encodeURIComponent(f).replace(/%2F/g, "/");
 
-    // Инициализация Mirador
+    // Каждая единица: скан (jpg) + манифест (json). Имена — как в репо.
+    const docs = [
+      { scan: "ГАРФ_5325_9_30_27.jpg",   manifest: "manifest.json" },
+      // Путь A: после переименования замените выше на "ГАРФ_5325_9_30_27.json"
+      // Для остальных листов раскомментируйте, когда создадите их json:
+      // { scan: "ГАРФ_5325_9_223_30_25.jpg", manifest: "ГАРФ_5325_9_223_30_25.json" },
+      // { scan: "ГАРФ_5325_9_223_30_26.jpg", manifest: "ГАРФ_5325_9_223_30_26.json" },
+      // { scan: "ГАРФ_5325_9_223_30_28.jpg", manifest: "ГАРФ_5325_9_223_30_28.json" },
+      // { scan: "ГАРФ_5325_9_223_30_29.jpg", manifest: "ГАРФ_5325_9_223_30_29.json" },
+      // { scan: "ГАРФ_5325_9_223_30_30.jpg", manifest: "ГАРФ_5325_9_223_30_30.json" },
+    ];
+
     Mirador.viewer({
       id: "mirador",
       selectedTheme: "light",
-      
-      // Каталог ресурсов (полка документов)
-      catalog: [
-        { manifestId: manifestUrl("ГАРФ_5325_9_30_27.json") },
-        // Добавьте другие манифесты здесь:
-        // { manifestId: manifestUrl("ГАРФ_5325_9_30_28.json") },
-      ],
-      
-      // Окна, которые открываются сразу
-      windows: [
-        { manifestId: manifestUrl("ГАРФ_5325_9_30_27.json") }
-      ],
-      
-      // Настройки языка
-      language: "ru"
+      language: "ru",
+      catalog: docs.map(d => ({ manifestId: url(d.manifest) })),
+      windows: docs.map(d => ({ manifestId: url(d.manifest) }))
     });
   </script>
 </body>
