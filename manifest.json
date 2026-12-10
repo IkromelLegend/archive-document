@@ -1,55 +1,169 @@
 {
   "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://ikromellegend.github.io/archive-document/manifest.json",
   "@type": "sc:Manifest",
-  "@id": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.json",
-  "label": "ГАРФ. Ф. 5325, оп. 9, д. 30, л. 27",
-  "thumbnail": {
-    "@id": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpg",
-    "format": "image/jpeg"
-  },
+  "label": "Архивный документ ГАРФ 5325-9-223-30",
+  "description": "Цифровой объект, включающий 6 листов архивного документа.",
   "metadata": [
     {
-      "label": "Хранитель",
-      "value": "ГАРФ"
+      "label": "Название документа",
+      "value": "ГАРФ 5325-9-223-30"
     },
     {
-      "label": "Шифр",
-      "value": "Ф. 5325, оп. 9, д. 30, л. 27"
+      "label": "Архивный шифр",
+      "value": "Ф. 5325, Оп. 9, Д. 223, Л. 30"
     },
     {
-      "label": "Тип",
-      "value": "Рукопись"
+      "label": "Количество листов",
+      "value": "6"
     },
     {
-      "label": "Язык",
-      "value": "Русский"
+      "label": "Источник",
+      "value": "Государственный архив Российской Федерации"
     }
   ],
-  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
-  "attribution": "GitHub: IkromelLegend/archive-document",
+  "license": "http://rightsstatements.org/vocab/InC/1.0/",
+  "attribution": "Предоставлено в образовательных целях",
+  "thumbnail": {
+    "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_25.jpg",
+    "@type": "dctypes:Image",
+    "format": "image/jpeg"
+  },
   "sequences": [
     {
+      "@id": "https://ikromellegend.github.io/archive-document/sequence/normal.json",
       "@type": "sc:Sequence",
-      "label": "Листы",
+      "label": "Основная последовательность",
       "canvases": [
         {
+          "@id": "https://ikromellegend.github.io/archive-document/canvas/25",
           "@type": "sc:Canvas",
-          "@id": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpg/canvas/1",
-          "label": "Л. 27",
-          "width": 2480,
-          "height": 3508,
+          "label": "Лист 1",
+          "width": 2000,
+          "height": 3000,
           "images": [
             {
+              "@id": "https://ikromellegend.github.io/archive-document/annotation/25",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpg/canvas/1",
               "resource": {
+                "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_25.jpg",
                 "@type": "dctypes:Image",
-                "@id": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/%D0%93%D0%90%D0%A0%D0%A4_5325_9_30_27.jpg",
                 "format": "image/jpeg",
-                "width": 2480,
-                "height": 3508
-              }
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://ikromellegend.github.io/archive-document/canvas/25"
+            }
+          ]
+        },
+        {
+          "@id": "https://ikromellegend.github.io/archive-document/canvas/26",
+          "@type": "sc:Canvas",
+          "label": "Лист 2",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@id": "https://ikromellegend.github.io/archive-document/annotation/26",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_26.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://ikromellegend.github.io/archive-document/canvas/26"
+            }
+          ]
+        },
+        {
+          "@id": "https://ikromellegend.github.io/archive-document/canvas/27",
+          "@type": "sc:Canvas",
+          "label": "Лист 3",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@id": "https://ikromellegend.github.io/archive-document/annotation/27",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_27.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://ikromellegend.github.io/archive-document/canvas/27"
+            }
+          ]
+        },
+        {
+          "@id": "https://ikromellegend.github.io/archive-document/canvas/28",
+          "@type": "sc:Canvas",
+          "label": "Лист 4",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@id": "https://ikromellegend.github.io/archive-document/annotation/28",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_28.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://ikromellegend.github.io/archive-document/canvas/28"
+            }
+          ]
+        },
+        {
+          "@id": "https://ikromellegend.github.io/archive-document/canvas/29",
+          "@type": "sc:Canvas",
+          "label": "Лист 5",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@id": "https://ikromellegend.github.io/archive-document/annotation/29",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_29.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://ikromellegend.github.io/archive-document/canvas/29"
+            }
+          ]
+        },
+        {
+          "@id": "https://ikromellegend.github.io/archive-document/canvas/30",
+          "@type": "sc:Canvas",
+          "label": "Лист 6",
+          "width": 2000,
+          "height": 3000,
+          "images": [
+            {
+              "@id": "https://ikromellegend.github.io/archive-document/annotation/30",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_30.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "width": 2000,
+                "height": 3000
+              },
+              "on": "https://ikromellegend.github.io/archive-document/canvas/30"
             }
           ]
         }
