@@ -39,8 +39,8 @@
           "@id": "https://ikromellegend.github.io/archive-document/canvas/25",
           "@type": "sc:Canvas",
           "label": "Лист 1",
-          "width": 2000,
-          "height": 3000,
+          "width": 1200,
+          "height": 1960,
           "images": [
             {
               "@id": "https://ikromellegend.github.io/archive-document/annotation/25",
@@ -50,8 +50,8 @@
                 "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_25.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "width": 2000,
-                "height": 3000
+                "width": 1200,
+                "height": 1960
               },
               "on": "https://ikromellegend.github.io/archive-document/canvas/25"
             }
@@ -61,8 +61,8 @@
           "@id": "https://ikromellegend.github.io/archive-document/canvas/26",
           "@type": "sc:Canvas",
           "label": "Лист 2",
-          "width": 2000,
-          "height": 3000,
+          "width": 1171,
+          "height": 2000,
           "images": [
             {
               "@id": "https://ikromellegend.github.io/archive-document/annotation/26",
@@ -72,8 +72,8 @@
                 "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_26.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "width": 2000,
-                "height": 3000
+                "width": 1171,
+                "height": 2000
               },
               "on": "https://ikromellegend.github.io/archive-document/canvas/26"
             }
@@ -83,8 +83,8 @@
           "@id": "https://ikromellegend.github.io/archive-document/canvas/27",
           "@type": "sc:Canvas",
           "label": "Лист 3",
-          "width": 2000,
-          "height": 3000,
+          "width": 1195,
+          "height": 2000,
           "images": [
             {
               "@id": "https://ikromellegend.github.io/archive-document/annotation/27",
@@ -94,8 +94,8 @@
                 "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_27.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "width": 2000,
-                "height": 3000
+                "width": 1195,
+                "height": 2000
               },
               "on": "https://ikromellegend.github.io/archive-document/canvas/27"
             }
@@ -105,8 +105,8 @@
           "@id": "https://ikromellegend.github.io/archive-document/canvas/28",
           "@type": "sc:Canvas",
           "label": "Лист 4",
-          "width": 2000,
-          "height": 3000,
+          "width": 1200,
+          "height": 1968,
           "images": [
             {
               "@id": "https://ikromellegend.github.io/archive-document/annotation/28",
@@ -116,8 +116,8 @@
                 "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_28.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "width": 2000,
-                "height": 3000
+                "width": 1200,
+                "height": 1968
               },
               "on": "https://ikromellegend.github.io/archive-document/canvas/28"
             }
@@ -127,8 +127,8 @@
           "@id": "https://ikromellegend.github.io/archive-document/canvas/29",
           "@type": "sc:Canvas",
           "label": "Лист 5",
-          "width": 2000,
-          "height": 3000,
+          "width": 1200,
+          "height": 1918,
           "images": [
             {
               "@id": "https://ikromellegend.github.io/archive-document/annotation/29",
@@ -138,8 +138,8 @@
                 "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_29.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "width": 2000,
-                "height": 3000
+                "width": 1200,
+                "height": 1918
               },
               "on": "https://ikromellegend.github.io/archive-document/canvas/29"
             }
@@ -149,8 +149,8 @@
           "@id": "https://ikromellegend.github.io/archive-document/canvas/30",
           "@type": "sc:Canvas",
           "label": "Лист 6",
-          "width": 2000,
-          "height": 3000,
+          "width": 1200,
+          "height": 1968,
           "images": [
             {
               "@id": "https://ikromellegend.github.io/archive-document/annotation/30",
@@ -160,8 +160,8 @@
                 "@id": "https://ikromellegend.github.io/archive-document/garf_5325_9_223_30_30.jpg",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
-                "width": 2000,
-                "height": 3000
+                "width": 1200,
+                "height": 1968
               },
               "on": "https://ikromellegend.github.io/archive-document/canvas/30"
             }
