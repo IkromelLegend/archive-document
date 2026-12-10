@@ -8,10 +8,22 @@
     "format": "image/jpeg"
   },
   "metadata": [
-    { "label": "Хранитель", "value": "ГАРФ" },
-    { "label": "Шифр", "value": "Ф. 5325, оп. 9, д. 30, л. 27" },
-    { "label": "Тип", "value": "Рукопись" },
-    { "label": "Язык", "value": "Русский" }
+    {
+      "label": "Хранитель",
+      "value": "ГАРФ"
+    },
+    {
+      "label": "Шифр",
+      "value": "Ф. 5325, оп. 9, д. 30, л. 27"
+    },
+    {
+      "label": "Тип",
+      "value": "Рукопись"
+    },
+    {
+      "label": "Язык",
+      "value": "Русский"
+    }
   ],
   "license": "http://creativecommons.org/publicdomain/mark/1.0/",
   "attribution": "GitHub: IkromelLegend/archive-document",
