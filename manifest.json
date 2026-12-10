@@ -1,0 +1,66 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@type": "sc:Manifest",
+  "@id": "https://github.com/IkromelLegend/archive-document/blob/main/ГАРФ_5325_9_30_27.json",
+  "label": "ГАРФ. Ф. 5325, оп. 9, д. 30, л. 27 — Рукопись о ст. 16 прелиминарного Рижского мирного договора",
+  "thumbnail": {
+    "@id": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/ГАРФ_5325_9_30_27.jpg",
+    "format": "image/jpeg"
+  },
+  "related": "https://github.com/IkromelLegend/archive-document/blob/main/ГАРФ_5325_9_30_27.jpg",
+  "metadata": [
+    { "label": "Хранитель", "value": "ГАРФ (Государственный архив Российской Федерации)" },
+    { "label": "Шифр", "value": "Ф. 5325, оп. 9, д. 30, л. 27" },
+    { "label": "Тип", "value": "Рукопись (автограф)" },
+    { "label": "Язык", "value": "Русский" },
+    { "label": "Листов в единице", "value": "1" },
+    { "label": "Содержание", "value": "Рассуждение о юридическом основании требований к Глав­архиву о выдаче архивов, вывезенных из Польши, со ссылкой на ст. 16 прелиминарного мирного договора, подписанного в Риге; критика предложений т. Бродского." }
+  ],
+  "description": "Цифровая копия рукописного листа из архивного дела.",
+  "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+  "attribution": "Проект archive-document (GitHub: IkromelLegend)",
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "label": "Листы",
+      "canvases": [
+        {
+          "@type": "sc:Canvas",
+          "@id": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/ГАРФ_5325_9_30_27.jpg/canvas/1",
+          "label": "Л. 27",
+          "width": 2480,
+          "height": 3508,
+          "images": [
+            {
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/ГАРФ_5325_9_30_27.jpg/canvas/1",
+              "resource": {
+                "@type": "dctypes:Image",
+                "@id": "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/ГАРФ_5325_9_30_27.jpg",
+                "format": "image/jpeg",
+                "width": 2480,
+                "height": 3508,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://iiif.example.org/iiif/2/ГАРФ_5325_9_30_27.jpg",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "structures": [
+    {
+      "@type": "sc:Range",
+      "@id": "https://github.com/IkromelLegend/archive-document/blob/main/ГАРФ_5325_9_30_27.json#range/1",
+      "label": "Документ",
+      "canvases": [
+        "https://raw.githubusercontent.com/IkromelLegend/archive-document/main/ГАРФ_5325_9_30_27.jpg/canvas/1"
+      ]
+    }
+  ]
+}
